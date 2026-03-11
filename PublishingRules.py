@@ -4,8 +4,6 @@ def should_publish(path):
   if not path.endswith('.txt'):
     return False
 
-
-
   with open(path, 'rb') as f:
     data = f.read().decode()
 
